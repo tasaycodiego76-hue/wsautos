@@ -6,7 +6,7 @@ const pool = require('./db'); //Acceso BD
 //Framework
 const app = express();
 
-//Configuración comunicación JSON
+//Configuración comunicación JSONNN
 app.use(express.json());
 
 //Configuración puerto
